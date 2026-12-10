@@ -1,0 +1,36 @@
+{
+  "config": {
+    "excludeMergePMTiles": false,
+    "excludePublicRepo": false,
+    "excludeGitHubReleases": true,
+    "excludeCatalogJson": false,
+    "excludeViewerData": false,
+    "excludeGitManagement": false
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-11T06:19:32.594+09:00",
+      "bytes": 0
+    },
+    {
+      "timestamp": "2026-12-11T06:35:24.820+09:00",
+      "bytes": 0
+    },
+    {
+      "timestamp": "2026-12-11T06:46:00.866+09:00",
+      "bytes": 0
+    }
+  ],
+  "history_limit": 10,
+  "over1GB": false,
+  "splitTier": "national",
+  "region_blocks": {},
+  "paths": {},
+  "JsonInformation": {
+    "fileName": "paths.config.json",
+    "FullPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\ksj_raw_pmtiles\\paths.config.json"
+  },
+  "pagedDatasets": {
+    "A53": "ksj_raw_pmtiles_A53"
+  }
+}
