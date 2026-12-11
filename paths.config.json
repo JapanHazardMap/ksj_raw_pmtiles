@@ -31,6 +31,14 @@
     {
       "timestamp": "2026-12-11T08:10:26.985+09:00",
       "bytes": 0
+    },
+    {
+      "timestamp": "2026-12-11T10:49:27.877+09:00",
+      "bytes": 0
+    },
+    {
+      "timestamp": "2026-12-11T22:23:19.456+09:00",
+      "bytes": 300978990
     }
   ],
   "history_limit": 10,
@@ -43,6 +51,7 @@
     "FullPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\ksj_raw_pmtiles\\paths.config.json"
   },
   "pagedDatasets": {
-    "A53": "ksj_raw_pmtiles_A53"
+    "A53": "ksj_raw_pmtiles_A53",
+    "A33": "ksj_raw_pmtiles_A33"
   }
 }
