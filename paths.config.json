@@ -9,14 +9,6 @@
   },
   "history": [
     {
-      "timestamp": "2026-12-11T06:19:32.594+09:00",
-      "bytes": 0
-    },
-    {
-      "timestamp": "2026-12-11T06:35:24.820+09:00",
-      "bytes": 0
-    },
-    {
       "timestamp": "2026-12-11T06:46:00.866+09:00",
       "bytes": 0
     },
@@ -43,6 +35,18 @@
     {
       "timestamp": "2026-12-14T04:37:31.543+09:00",
       "bytes": 737646077
+    },
+    {
+      "timestamp": "2026-12-23T23:02:02.850+09:00",
+      "bytes": 790469266
+    },
+    {
+      "timestamp": "2026-12-23T23:17:59.250+09:00",
+      "bytes": 790469266
+    },
+    {
+      "timestamp": "2026-12-23T23:42:49.667+09:00",
+      "bytes": 790469266
     }
   ],
   "history_limit": 10,
@@ -59,6 +63,7 @@
     "A33": "ksj_raw_pmtiles_A33",
     "A40": "ksj_raw_pmtiles_A40",
     "A22": "ksj_raw_pmtiles_A22",
-    "N10": "ksj_raw_pmtiles_N10"
+    "N10": "ksj_raw_pmtiles_N10",
+    "A31a": "ksj_raw_pmtiles_A31a"
   }
 }
